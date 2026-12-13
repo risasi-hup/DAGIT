@@ -13,5 +13,5 @@ ipfs://bafkreihnfncevpozxbo2yguyl4ql5f7ucar75nzw3vjtexvgpd6gut3ruq,(ipfs://bafkr
 - **Telegram:** https://t.me/RISASIMANI
 - **GitHub:** https://github.com/risasi-hup
 - **Whitepaper:** https://github.com/user-attachments/files/35488179/RISASIMANI_RSM_Whitepaper.pdf
-
+https://gateway.pinata.cloud/ipfs/bafkreihnfncevpozxbo2yguyl4ql5f7ucar75nzw3vjtexvgpd6gut3ruq
 The metadata file provides token details and project links; listing them here does not constitute third-party verification or guarantee that wallets, token directories, or BscScan will display or verify these links.
