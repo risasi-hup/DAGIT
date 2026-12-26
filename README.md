@@ -39,3 +39,4 @@ ZİNCİRDEKİ KAYIT (kayıt sözleşmesi)
 <img width="32" height="32" alt="logo-32 (1)" src="https://github.com/user-attachments/assets/a8045277-aa6c-4b28-a9e6-e9a144b3ee28" />[bscscan-basvuru (3).txt](https://github.com/user-attachments/files/36856307/bscscan-basvuru.3.txt)
 <img width="512" height="512" alt="logo-512 (1)" src="https://github.com/user-attachments/assets/ce372ee4-0afb-4ae8-a13a-404b21863e66" />
 <img width="64" height="64" alt="logo-64" src="https://github.com/user-attachments/assets/4b02b662-1c67-4bae-81d9-fbaba96431ad" />
+RSM-ASSETS|1798263410705|0xf394A750c47DfeEb134C4CbE05AAe13199e88e4e|0xed0d0cf4c0f78dd3d756ec3b188bed2ec9e4f31e4be5a7c5d8be6c4c14f15d50
